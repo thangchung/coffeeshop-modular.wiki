@@ -7,6 +7,7 @@
 - https://github.com/KorzhCom/EasyData
 
 # Minimal APIs
+- https://github.com/stphnwlsh/CleanMinimalApi => cool one with unit tests and integration tests
 - https://github.dev/mehdihadeli/ecommerce-microservices => borrow some stuff :)
 - https://github.com/martincostello/dotnet-minimal-api-integration-testing => integration tests
 - https://github.com/anuraj/MinimalApi => good organization codes
