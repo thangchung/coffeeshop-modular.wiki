@@ -6,6 +6,9 @@
 # Expose data for demo
 - https://github.com/KorzhCom/EasyData
 
+# Identity with JWT 
+- https://github.com/IzyPro/VendingMachine/blob/main/Match/Services/UserService.cs
+
 # Minimal APIs
 - https://github.com/stphnwlsh/CleanMinimalApi => cool one with unit tests and integration tests
 - https://github.dev/mehdihadeli/ecommerce-microservices => borrow some stuff :)
