@@ -7,6 +7,7 @@
 - https://github.com/KorzhCom/EasyData
 
 # Identity with JWT 
+- Many functionalities of user management: https://github.com/madeyoga/AuthEndpoints#supported-endpoints
 - https://github.com/IzyPro/VendingMachine/blob/main/Match/Services/UserService.cs
 
 # Minimal APIs
